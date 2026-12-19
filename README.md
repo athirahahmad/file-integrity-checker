@@ -1,2 +1,3 @@
-# file-integrity-checker
-A Python-based file integrity checker using SHA-256 hashing.
+# File Integrity Checker
+
+🔗 **Live Demo:** [Try File Integrity Checker](https://file-integrity-checker-ncmp9pen4nygpq6akq7dia.streamlit.app/)
